@@ -13,11 +13,6 @@
     <description>Library for recording logging behaviour during tests.</description>
     <inceptionYear>2017</inceptionYear>
 
-    <organization>
-        <name>Novatec Consulting GmbH</name>
-        <url>http://www.novatec-gmbh.de</url>
-    </organization>
-
     <licenses>
         <license>
             <name>The Apache License, Version 2.0</name>
@@ -240,9 +235,7 @@
         <developer>
             <id>slu</id>
             <name>Stefan Ludwig</name>
-            <email>stefan.ludwig@novatec-gmbh.de</email>
-            <organization>Novatec Consulting GmbH</organization>
-            <organizationUrl>http://www.novatec-gmbh.de</organizationUrl>
+            <email>github@slu-it.de</email>
             <roles>
                 <role>developer</role>
             </roles>
