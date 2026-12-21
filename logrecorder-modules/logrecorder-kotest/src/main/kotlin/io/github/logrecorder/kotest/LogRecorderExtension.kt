@@ -8,7 +8,7 @@ import io.kotest.core.extensions.TestCaseExtension
 import io.kotest.core.listeners.AfterInvocationListener
 import io.kotest.core.listeners.BeforeInvocationListener
 import io.kotest.core.test.TestCase
-import io.kotest.core.test.TestResult
+import io.kotest.engine.test.TestResult
 import io.kotest.core.test.TestScope
 import io.kotest.core.test.TestType
 import kotlinx.coroutines.withContext

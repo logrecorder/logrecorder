@@ -22,7 +22,7 @@
 
         <dependency>
             <groupId>io.kotest</groupId>
-            <artifactId>kotest-framework-api-jvm</artifactId>
+            <artifactId>kotest-framework-engine-jvm</artifactId>
             <scope>provided</scope>
         </dependency>
     </dependencies>

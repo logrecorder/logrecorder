@@ -72,6 +72,7 @@ internal class LogRecorderExtension : BeforeTestExecutionCallback, AfterTestExec
 
     private var ExtensionContext.logRecorderContext: LogRecorderContext
         get() = store.get("log-recorder-context", LogRecorderContext::class.java)
+            ?: error("no log recorder context found in extension store!")
         set(value) = store.put("log-recorder-context", value)
 
     private val ExtensionContext.store: ExtensionContext.Store

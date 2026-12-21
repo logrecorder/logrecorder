@@ -44,7 +44,7 @@
         </dependency>
         <dependency>
             <groupId>io.kotest</groupId>
-            <artifactId>kotest-runner-junit5-jvm</artifactId>
+            <artifactId>kotest-runner-junit6-jvm</artifactId>
             <scope>test</scope>
         </dependency>
     </dependencies>
@@ -127,12 +127,12 @@
             </dependency>
             <dependency>
                 <groupId>io.kotest</groupId>
-                <artifactId>kotest-framework-api-jvm</artifactId>
+                <artifactId>kotest-framework-engine-jvm</artifactId>
                 <version>${kotest.version}</version>
             </dependency>
             <dependency>
                 <groupId>io.kotest</groupId>
-                <artifactId>kotest-runner-junit5-jvm</artifactId>
+                <artifactId>kotest-runner-junit6-jvm</artifactId>
                 <version>${kotest.version}</version>
             </dependency>
             <dependency>
