@@ -1,0 +1,7 @@
+schemaVersion: "1"
+agent: slu-sbx-vibe-kit
+workspace: .
+
+kits:
+  - ghcr.io/slu-it/slu-sbx-vibe-kit:latest
+  - ghcr.io/slu-it/slu-sbx-java-kit:25
